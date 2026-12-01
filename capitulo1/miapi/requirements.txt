@@ -1,0 +1,5 @@
+#Para crear apis
+fastapi
+
+#Servidor de apps
+uvicorn
