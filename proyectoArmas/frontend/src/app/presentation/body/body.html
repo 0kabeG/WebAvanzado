@@ -1,0 +1,37 @@
+<div class="container shell py-4 py-lg-5">
+  <div class="intro mb-4 mb-lg-5">
+    <p class="section-label mb-2">Control documental</p>
+    <h1 class="mb-2">Registro de armamento</h1>
+    <p class="text-secondary mb-0">Consulta expedientes y captura nuevos registros administrativos.</p>
+  </div>
+
+  <!-- Consulta cursoAvanzado/frontend/src/app/presentation/body/body.html para enlazar el evento de guardado y mostrar mensajes de respuesta. -->
+  <div class="row g-4 align-items-start">
+    <section class="col-12 col-lg-8" aria-labelledby="listado">
+      <div class="surface">
+        <header class="panel-header">
+          <h2 id="listado">Expedientes registrados</h2>
+          <p>Registros de la API de ejemplo</p>
+        </header>
+        <!-- El listado pasa cada registro a la ficha y recibe el evento de eliminación. -->
+        @if (guns().length) {
+          @for (gun of guns(); track gun.id) {
+            <app-guncard [gunInput]="gun" (idGun)="deleteGuns($event)"></app-guncard>
+          }
+        } @else {
+          <p class="m-0 p-4 text-secondary">Sin registros disponibles.</p>
+        }
+        <!-- AquÃ­ puedes mostrar los estados de carga, error y lista vacÃ­a cuando conectes el servicio. -->
+      </div>
+    </section>
+    <section class="col-12 col-lg-4" aria-label="Captura de expediente">
+      @if (insert()) {
+        <p class="alert alert-success" role="status">{{ message() }}</p>
+      }
+      @if (error()) {
+        <p class="alert alert-danger" role="alert">{{ message() }}</p>
+      }
+      <app-gunform (gunNew)="insertGun($event)"></app-gunform>
+    </section>
+  </div>
+</div>

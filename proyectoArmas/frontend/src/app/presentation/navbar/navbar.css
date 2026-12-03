@@ -1,0 +1,6 @@
+﻿.masthead { background: #152921; color: #fff; border-bottom: 3px solid #bbae80; }
+.brand { color: inherit; }
+.brand strong { display: block; font-size: 1.15rem; }
+.brand small { display: block; color: #d0dbd4; font-size: .875rem; }
+.monogram { display: grid; place-items: center; width: 2.65rem; height: 2.65rem; border: 1px solid #9aab9e; border-radius: .55rem; font-family: Georgia, serif; font-size: 1.5rem; }
+.environment { color: #e2e9e4; font-size: .875rem; text-align: right; }

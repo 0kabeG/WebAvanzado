@@ -1,0 +1,22 @@
+﻿:root {
+  --line: #dce4dd;
+  --muted: #526159;
+}
+
+body {
+  background: #f3f6f2;
+  color: #20322a;
+}
+
+.shell { max-width: 1160px; }
+
+.surface {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+  box-shadow: 0 .25rem .8rem rgb(31 56 43 / 5%);
+}
+
+.panel-header { border-bottom: 1px solid var(--line); padding: 1.25rem 1.5rem; }
+.panel-header h2 { margin: 0 0 .3rem; font-size: 1.2rem; font-weight: 700; }
+.panel-header p { margin: 0; color: var(--muted); font-size: .9375rem; }

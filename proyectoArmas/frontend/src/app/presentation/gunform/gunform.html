@@ -1,0 +1,26 @@
+<div class="surface">
+  <header class="panel-header">
+    <h2>Nuevo registro</h2>
+    <p>Captura el nombre, modelo y calibre.</p>
+  </header>
+  <!-- Consulta cursoAvanzado/frontend/src/app/presentation/userform/userform.html. Los campos se enlazan con GunCreate mediante ngModel. -->
+  <form class="capture" (ngSubmit)="emitGun()">
+    <div class="mb-3">
+      <label for="nombre" class="form-label">Nombre</label>
+      <input id="nombre" name="name" class="form-control" [(ngModel)]="gun().name">
+      @if (error()) {
+        <p class="text-danger mt-2 mb-0" role="alert">{{ message() }}</p>
+      }
+    </div>
+    <div class="mb-3">
+      <label for="modelo" class="form-label">Modelo</label>
+      <input id="modelo" name="model" class="form-control" [(ngModel)]="gun().model">
+    </div>
+    <div class="mb-4">
+      <label for="calibre" class="form-label">Calibre</label>
+      <input id="calibre" name="caliber" class="form-control" [(ngModel)]="gun().caliber">
+    </div>
+    <!-- El envío activa la validación y el evento definidos en gunform.ts. -->
+    <button class="btn btn-success w-100" type="submit">Registrar</button>
+  </form>
+</div>

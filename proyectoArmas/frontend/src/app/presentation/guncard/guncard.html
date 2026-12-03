@@ -1,0 +1,15 @@
+<article class="record d-flex flex-column flex-sm-row justify-content-between gap-3 border-bottom">
+  <div>
+    <h3 class="h5 mb-2">{{ gunInput().name }}</h3>
+    <dl class="mb-0">
+      <dt>Modelo</dt>
+      <dd>{{ gunInput().model }}</dd>
+      <dt>Calibre</dt>
+      <dd class="mb-0">{{ gunInput().caliber }}</dd>
+    </dl>
+  </div>
+  <div>
+    <!-- Consulta cursoAvanzado/frontend/src/app/presentation/usercard/usercard.html para ver el ejemplo de entrada y el evento de eliminación. -->
+    <button class="btn btn-outline-danger" type="button" (click)="emitGunId()">Eliminar registro</button>
+  </div>
+</article>

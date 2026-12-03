@@ -1,0 +1,4 @@
+﻿.capture { padding: 1.25rem 1.5rem 1.5rem; }
+.form-label { font-size: .9375rem; font-weight: 600; }
+.form-control { min-height: 2.75rem; }
+.btn-success { --bs-btn-disabled-bg: #33594a; --bs-btn-disabled-border-color: #33594a; --bs-btn-disabled-opacity: 1; min-height: 2.75rem; }
